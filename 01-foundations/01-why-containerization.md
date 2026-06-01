@@ -1,0 +1,3 @@
+Simple: Imagine you built an app on your laptop and it works perfectly. But when your teammate runs it on their machine, it breaks. The reason? Different OS, different software versions, different configs. Containerization solves this "works on my machine" problem by packaging your app along with everything it needs to run — so it works the same everywhere.
+
+Interview Definition: Containerization is a method of packaging an application along with its dependencies, libraries, configuration files, and runtime into a single isolated unit called a container. This ensures that the application runs consistently across different environments — development, testing, and production — regardless of the underlying infrastructure.
